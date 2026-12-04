@@ -1,0 +1,20 @@
+{
+  "name": "pypsrp",
+  "package": "pypsrp",
+  "version": "1.0.0",
+  "title": "مكتبة pypsrp — مكتبة pypsrp للغة APL للغة APL",
+  "description": "مكتبة pypsrp للغة APL. كلمات عربية للغة APL تلف حزمة pypsrp.",
+  "entry": "pypsrp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypsrp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypsrp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypsrp"
+}

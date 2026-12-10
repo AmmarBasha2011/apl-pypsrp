@@ -3,7 +3,7 @@
  "package": "pypsrp",
  "version": "1.0.0",
  "title": "مكتبة pypsrp للغة APL",
- "description": "مكتبة pypsrp للغة APL. كلمات عربية للغة APL تلف حزمة pypsrp.",
+ "description": "تشغيل أوامر PowerShell عن بعد بأسماء عربية: الجلسات والتشفير.",
  "entry": "pypsrp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
